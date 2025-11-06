@@ -1,0 +1,9 @@
+.env
+tasks.db
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+data/
+
